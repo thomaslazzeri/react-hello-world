@@ -1,0 +1,1 @@
+Creazione di un esercizio con di un app React utilizzando Vite
